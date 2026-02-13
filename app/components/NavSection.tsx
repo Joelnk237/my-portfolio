@@ -7,9 +7,9 @@ import { useTranslation } from "@/app/hooks/useTranslation";  // for Translation
 import Link from "next/link";
 
 export default function NavSection() {
-    const t = useTranslation(); // für Traduction
+  const t = useTranslation(); // für Traduction
 
-const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
   const [hiddenHeader, setHiddenHeader] = useState(false);
   const [lastScrollTop, setLastScrollTop] = useState(0);
 
@@ -38,25 +38,25 @@ const [isOpen, setIsOpen] = useState(false);
   //Sprache aktualisieren bzw. festlegen
   const [locale, setLocale] = useState("en");
 
-useEffect(() => {
-  if (typeof window !== "undefined") {
-    const search = new URLSearchParams(window.location.search);
-    setLocale(search.get("lang") || "en");
-  }
-}, []);
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      const search = new URLSearchParams(window.location.search);
+      setLocale(search.get("lang") || "en");
+    }
+  }, []);
 
-// Funktion bei ausgelöstem Event: Sprache ändern
-const changeLanguage = () => {
-  const nextLang = locale === "de" ? "en" : "de";
-  const url = new URL(window.location.href);
-  url.searchParams.set("lang", nextLang);
-  window.location.href = url.toString();
-};
+  // Funktion bei ausgelöstem Event: Sprache ändern
+  const changeLanguage = () => {
+    const nextLang = locale === "de" ? "en" : "de";
+    const url = new URL(window.location.href);
+    url.searchParams.set("lang", nextLang);
+    window.location.href = url.toString();
+  };
 
-//Ende
+  //Ende
 
-	return (
-        <>
+  return (
+    <>
       {/* === Principal Navbar === */}
       <motion.nav
         initial={{ y: 0 }}
@@ -87,7 +87,7 @@ const changeLanguage = () => {
 
             {/* Sprache (Button) */}
             <button
-                onClick={changeLanguage}
+              onClick={changeLanguage}
               className="relative group ml-2 p-2 bg-gray-900/50 dark:bg-gray-800/60 backdrop-blur-xl rounded-xl 
                 border border-green-500 dark:border-gray-700 hover:border-primary dark:hover:border-primary 
                 transition-all shadow-lg"
@@ -154,7 +154,7 @@ const changeLanguage = () => {
                 </li>
               ))}
             </ul>
-            <div className='pt-6 border-t border-gray-200 dark:border-gray-700' style={{opacity: 1, transform: 'none'}}>
+            <div className='pt-6 border-t border-gray-200 dark:border-gray-700' style={{ opacity: 1, transform: 'none' }}>
               <p>Let&apos;s build something legendary together</p>
             </div>
           </motion.aside>
@@ -175,8 +175,8 @@ const changeLanguage = () => {
         )}
       </AnimatePresence>
     </>
-        
-        
 
-            	);
+
+
+  );
 }
