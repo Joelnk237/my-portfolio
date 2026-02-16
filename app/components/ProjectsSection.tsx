@@ -41,9 +41,12 @@ export default function ProjectsSection() {
 								<span className='text-sm px-3 py-1 bg-gray-900/50 rounded-full border border-blue-500/20'>Next</span>
 								<span className='text-sm px-3 py-1 bg-gray-900/50 rounded-full border border-blue-500/20'>Docker</span>
 							</div>
-							<div className="flex gap-2">
-								<a href="https://git.thm.de/jgnk06/wettercheck" className="text-blue-400 hover:text-blue-300 font-medium text-sm sm:text-base">
-									View Project →
+							<div className="flex gap-10">
+								<a href="https://github.com/Hangar-By-Thm/backend" className="text-blue-400 hover:text-blue-300 font-medium text-sm sm:text-base">
+									View Backend Project →
+								</a>
+								<a href="https://github.com/Hangar-By-Thm/frontend" className="text-blue-400 hover:text-blue-300 font-medium text-sm sm:text-base">
+									View Frontend Project →
 								</a>
 							</div></div>
 						</div>
